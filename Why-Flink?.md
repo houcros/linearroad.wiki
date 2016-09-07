@@ -8,6 +8,7 @@ Flink is an open source platform for distributed stream and batch data processin
 + Stable platform and with an active community
 + Allows for custom data sources
 + Good streaming support
++ Great support of operations: map, reduce, join, cogroup, union, etc.
 
 ## Weaknesses
 
