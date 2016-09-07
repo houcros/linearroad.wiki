@@ -1,0 +1,1 @@
+The benchmark is described in great detail in the [original paper](http://www.isys.ucl.ac.be/vldb04/eProceedings/contents/pdf/RS12P1.PDF). Here we will just give a broad overview, so that we can get an idea of what needs to be implemented.
