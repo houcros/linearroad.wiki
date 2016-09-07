@@ -1,0 +1,1 @@
+Some ideas and improvements for future versions of this implementation.
