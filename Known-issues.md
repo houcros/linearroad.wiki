@@ -1,0 +1,1 @@
+There are some known issues in the project, that due to time and resource constraints were not possible to solve yet. They should be taking into account when using this implementation.
